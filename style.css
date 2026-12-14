@@ -1,0 +1,237 @@
+/* Base */
+body {
+  margin: 0;
+  background: #ffffff;
+  font-family: Inter, system-ui, sans-serif;
+  color: #1F2A2C;
+  line-height: 1.6;
+}
+a { color: #0F5257; }
+a:hover { color: #0A3A3E; }
+
+.wrap {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+  box-sizing: border-box;
+}
+.section { padding-top: 72px; padding-bottom: 72px; }
+.alt { background: #F3F7F6; }
+
+/* Headings and text */
+h1, h2 { font-family: Lora, Georgia, serif; color: #0F2E31; }
+h1 { font-size: 48px; line-height: 1.15; margin: 12px 0 20px; }
+h2 { font-size: 34px; margin: 0 0 16px; }
+h2.title-tight { margin: 0 0 8px; }
+h2.title-spaced { margin: 0 0 32px; }
+h2.title-after-eyebrow { margin: 8px 0 16px; }
+
+.eyebrow {
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #A9480F;
+}
+.text { margin: 0 0 16px; font-size: 17px; color: #3A4A4C; }
+.intro { margin: 0 0 32px; font-size: 17px; color: #3A4A4C; max-width: 680px; }
+.link-strong { font-weight: 600; }
+
+/* Buttons */
+.btn {
+  text-decoration: none;
+  font-weight: 600;
+  padding: 14px 24px;
+  border-radius: 6px;
+  min-height: 44px;
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+}
+.btn-primary, .btn-primary:hover { background: #0F5257; color: #FFFFFF; }
+.btn-outline, .btn-outline:hover { background: #FFFFFF; color: #0F5257; border: 1px solid #0F5257; }
+.btn-light, .btn-light:hover { background: #FFFFFF; color: #0F5257; }
+.btn-accent, .btn-accent:hover { background: #A9480F; color: #FFFFFF; font-size: 15px; padding: 12px 22px; }
+.btn-row { display: flex; flex-wrap: wrap; gap: 12px; }
+
+/* Top bar */
+.topbar { background: #0F5257; color: #FFFFFF; font-size: 14px; }
+.topbar .wrap {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px 24px;
+  padding-top: 8px;
+  padding-bottom: 8px;
+}
+
+/* Header */
+.site-header { border-bottom: 1px solid #DCE5E4; background: #FFFFFF; }
+.header-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 32px;
+  padding-top: 16px;
+  padding-bottom: 8px;
+}
+.brand { display: flex; align-items: center; gap: 14px; }
+.logo {
+  width: 56px;
+  height: 56px;
+  background: #E6EFEE;
+  border-radius: 8px;
+  font-size: 11px;
+  color: #4A5A5C;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+.brand-name {
+  font-family: Lora, Georgia, serif;
+  font-size: 22px;
+  font-weight: 700;
+  color: #0F5257;
+  line-height: 1.2;
+}
+.brand-sub { font-size: 13px; color: #4A5A5C; }
+
+.main-nav { display: flex; flex-wrap: wrap; gap: 0 20px; padding-bottom: 4px; }
+.navlink {
+  color: #1F2A2C;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  padding: 12px 4px;
+  display: inline-block;
+}
+.navlink:hover { color: #0F5257; text-decoration: underline; }
+
+/* Two-column layouts */
+.split {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr));
+  gap: 48px;
+  align-items: center;
+}
+.hero { gap: 40px; padding-top: 64px; padding-bottom: 64px; }
+.hero-lead { font-size: 18px; color: #3A4A4C; margin: 0 0 28px; max-width: 560px; }
+
+.photo {
+  width: 100%;
+  aspect-ratio: 7 / 5;
+  object-fit: cover;
+  border-radius: 12px;
+  display: block;
+}
+.photo-wide { aspect-ratio: 16 / 10; }
+
+/* Figures */
+.figures { background: #0F5257; color: #FFFFFF; }
+.figures .wrap {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 24px;
+  padding-top: 36px;
+  padding-bottom: 36px;
+}
+.figure-num { font-family: Lora, Georgia, serif; font-size: 40px; font-weight: 700; }
+.figure-label { font-size: 15px; color: #D5E8E6; }
+
+/* Timeline */
+.journey-title {
+  font-size: 15px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #A9480F;
+  margin: 56px 0 20px;
+}
+.timeline {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+  gap: 24px;
+}
+.milestone { border-top: 3px solid #0F5257; padding-top: 14px; }
+.milestone-year { font-family: Lora, Georgia, serif; font-size: 24px; font-weight: 700; color: #0F5257; }
+.milestone-text { color: #3A4A4C; }
+
+/* Cards */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+  gap: 20px;
+}
+.card {
+  background: #FFFFFF;
+  border: 1px solid #DCE5E4;
+  border-radius: 10px;
+  padding: 24px;
+}
+.card h3 { margin: 0 0 6px; font-size: 19px; color: #0F5257; }
+.card p { margin: 0; color: #3A4A4C; }
+.card-top { border: 0; border-top: 4px solid #0F5257; }
+.card-top h3 { color: #0F2E31; }
+
+/* Nursing */
+.facts { margin: 0 0 24px; padding-left: 20px; color: #3A4A4C; font-size: 16px; }
+
+/* Visit */
+.visit-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+  gap: 32px;
+}
+.visit-grid h3 { margin: 0 0 8px; font-size: 19px; color: #0F5257; }
+.visit-grid p { margin: 0; color: #3A4A4C; }
+
+/* Careers and support */
+.panels {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr));
+  gap: 24px;
+}
+.panel {
+  background: #FFFFFF;
+  border: 1px solid #DCE5E4;
+  border-radius: 12px;
+  padding: 36px;
+}
+.panel h2 { font-size: 28px; margin: 0 0 12px; }
+.panel p { margin: 0 0 24px; color: #3A4A4C; font-size: 17px; }
+.panel-dark { background: #0F5257; color: #FFFFFF; border: 0; }
+.panel-dark h2 { color: inherit; }
+.panel-dark p { color: #D5E8E6; }
+
+/* Footer */
+.site-footer { background: #0F2E31; color: #D5E8E6; font-size: 15px; }
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+  gap: 32px;
+  padding-top: 56px;
+  padding-bottom: 40px;
+}
+.footer-name {
+  font-family: Lora, Georgia, serif;
+  font-size: 20px;
+  font-weight: 700;
+  color: #FFFFFF;
+  margin-bottom: 8px;
+}
+.footer-heading { font-weight: 600; color: #FFFFFF; margin-bottom: 8px; }
+.footer-links { display: flex; flex-direction: column; gap: 4px; }
+.footer-links a, .footer-links a:hover { color: #D5E8E6; }
+.map {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  background: #1C4549;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #D5E8E6;
+  font-size: 14px;
+}
+.footer-bottom { border-top: 1px solid #2A5458; padding-top: 16px; padding-bottom: 24px; font-size: 13px; }
