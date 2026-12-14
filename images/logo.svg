@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-6 -6 172 132" role="img" aria-label="BMCH">
+  <path d="M80 0h40v40h40v40h-40v40h-40v-40h-80v-40h80z" fill="#0F5257" stroke="#0F5257" stroke-width="10" stroke-linejoin="round"/>
+  <g fill="#FFFFFF" font-family="Lora, Georgia, 'Times New Roman', serif" font-weight="700" font-size="31" text-anchor="middle" dominant-baseline="central">
+    <text x="20" y="61">B</text>
+    <text x="60" y="61">M</text>
+    <text x="100" y="61">C</text>
+    <text x="140" y="61">H</text>
+    <text x="100" y="21">C</text>
+    <text x="100" y="101">C</text>
+  </g>
+</svg>
