@@ -1,47 +1,14 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<title>Burrows Memorial Christian Hospital</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:wght@500;600;700&display=swap">
-<link rel="stylesheet" href="style.css">
-</head>
-<body>
+<?php
+/**
+ * Homepage. WordPress uses this file for the site's front page automatically.
+ *
+ * @package bmch-alipur
+ */
 
-<!-- Top bar -->
-<div class="topbar">
-  <div class="wrap">
-    <span><strong>Emergency, 24 hours:</strong> [EMERGENCY NUMBER]</span>
-    <span><strong>Outpatients (OPD):</strong> [OPD DAYS AND HOURS]</span>
-  </div>
-</div>
+get_header();
+?>
 
-<!-- Header -->
-<header class="site-header">
-  <div class="wrap header-row">
-    <div class="brand">
-      <img src="images/logo.svg" alt="BMCH logo" class="logo">
-      <div>
-        <div class="brand-name">Burrows Memorial Christian Hospital</div>
-        <div class="brand-sub">Alipur, Cachar, Assam · A unit of the Emmanuel Hospital Association</div>
-      </div>
-    </div>
-    <a href="#support" class="btn btn-accent">Support us</a>
-  </div>
-  <nav aria-label="Main" class="wrap main-nav">
-    <a class="navlink" href="#top">Home</a>
-    <a class="navlink" href="#about">About</a>
-    <a class="navlink" href="#departments">Departments</a>
-    <a class="navlink" href="#nursing">School of Nursing</a>
-    <a class="navlink" href="#community">Community Health</a>
-    <a class="navlink" href="#visit">Patients and Visitors</a>
-    <a class="navlink" href="#careers">Careers</a>
-    <a class="navlink" href="#support">Support Us</a>
-    <a class="navlink" href="#contact">Contact</a>
-  </nav>
-</header>
+<main id="content">
 
 <!-- Hero -->
 <section id="top" class="alt">
@@ -55,7 +22,7 @@
         <a href="#departments" class="btn btn-outline">Our services</a>
       </div>
     </div>
-    <img src="images/hero.jpg" alt="The entrance and School of Nursing building of Burrows Memorial Christian Hospital" class="photo photo-wide">
+    <img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/buildings/hospital-entrance.jpg' ) ); ?>" alt="The entrance and School of Nursing building of Burrows Memorial Christian Hospital" class="photo photo-wide">
   </div>
 </section>
 
@@ -73,7 +40,7 @@
 <section id="about">
   <div class="wrap section">
     <div class="split">
-      <img src="images/about.jpg" alt="The main hospital building in Alipur" class="photo">
+      <img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/buildings/main-building.jpg' ) ); ?>" alt="The main hospital building in Alipur" class="photo">
       <div>
         <h2>About us</h2>
         <p class="text">Burrows Memorial Christian Hospital was founded in 1935 by Dr. Crozier and other missionaries to serve the people of Assam. When the hospital was burned down about twelve years later, the staff rebuilt it and carried on.</p>
@@ -112,7 +79,7 @@
 <!-- Nursing -->
 <section id="nursing">
   <div class="wrap section split">
-    <img src="images/nursing.jpg" alt="A nurse caring for patients on a hospital ward" class="photo">
+    <img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/nursing/nurses-on-ward.jpg' ) ); ?>" alt="A nurse caring for patients on a hospital ward" class="photo">
     <div>
       <div class="eyebrow">School of Nursing</div>
       <h2 class="title-after-eyebrow">Training nurses since 1953</h2>
@@ -169,30 +136,7 @@
   </div>
 </section>
 
-<!-- Contact / footer -->
-<footer id="contact" class="site-footer">
-  <div class="wrap footer-grid">
-    <div>
-      <div class="footer-name">Burrows Memorial Christian Hospital</div>
-      <div>[POSTAL ADDRESS]<br>Cachar district, Assam [PIN CODE]</div>
-    </div>
-    <div>
-      <div class="footer-heading">Contact</div>
-      <div>Phone: [PHONE NUMBERS]<br>Email: [EMAIL]</div>
-    </div>
-    <div>
-      <div class="footer-heading">Quick links</div>
-      <div class="footer-links">
-        <a href="#departments">Departments</a>
-        <a href="#nursing">School of Nursing</a>
-        <a href="#careers">Careers</a>
-        <a href="#support">Support us</a>
-      </div>
-    </div>
-    <div class="map">Map</div>
-  </div>
-  <div class="wrap footer-bottom">© [YEAR] Burrows Memorial Christian Hospital, a unit of the Emmanuel Hospital Association</div>
-</footer>
+</main>
 
-</body>
-</html>
+<?php
+get_footer();

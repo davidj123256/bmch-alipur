@@ -1,0 +1,177 @@
+/*
+ * Styles added for WordPress: menus, the mobile header and inner pages.
+ * The original page design is in style.css.
+ */
+
+/* Accessibility */
+.skip-link {
+  position: absolute;
+  left: 16px;
+  top: -100px;
+  z-index: 100;
+  padding: 12px 20px;
+  background: #FFFFFF;
+  color: #0F5257;
+  font-weight: 600;
+}
+.skip-link:focus { top: 8px; }
+:focus-visible { outline: 3px solid #A9480F; outline-offset: 2px; }
+.topbar :focus-visible,
+.site-footer :focus-visible,
+.panel-dark :focus-visible { outline-color: #FFFFFF; }
+.screen-reader-text {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* Header */
+a.brand { text-decoration: none; }
+.brand-name, .brand-sub { display: block; }
+
+.nav-list, .nav-list .sub-menu, ul.footer-links { list-style: none; margin: 0; padding: 0; }
+.nav-list { display: flex; flex-wrap: wrap; gap: 0 20px; }
+.nav-list > li { position: relative; display: flex; }
+.nav-list .current-menu-item > .navlink,
+.nav-list .current-menu-ancestor > .navlink { color: #0F5257; box-shadow: inset 0 -3px #A9480F; }
+
+/* Dropdowns */
+.nav-list > .menu-item-has-children > .navlink::after {
+  content: "";
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  margin: 0 2px 3px 8px;
+  border: solid currentColor;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+.nav-list .sub-menu {
+  position: absolute;
+  top: 100%;
+  left: -12px;
+  z-index: 10;
+  min-width: 230px;
+  padding: 8px 0;
+  background: #FFFFFF;
+  border: 1px solid #DCE5E4;
+  border-top: 3px solid #0F5257;
+  visibility: hidden;
+  opacity: 0;
+}
+.nav-list li:hover > .sub-menu,
+.nav-list li:focus-within > .sub-menu { visibility: visible; opacity: 1; }
+.nav-list .sub-menu .navlink { display: block; padding: 10px 16px; }
+.nav-list .sub-menu .navlink:hover { background: #F3F7F6; }
+.nav-list .sub-menu .current-menu-item > .navlink { box-shadow: inset 3px 0 #A9480F; }
+
+.menu-toggle { display: none; }
+
+/* Inner pages */
+.page-header .wrap { padding-top: 56px; padding-bottom: 48px; }
+.page-header h1 { margin: 0; font-size: 42px; max-width: 900px; overflow-wrap: break-word; }
+.page-body { padding-top: 48px; padding-bottom: 72px; }
+.page-image { margin-bottom: 40px; }
+.page-image img { display: block; width: 100%; height: auto; max-height: 480px; object-fit: cover; border-radius: 12px; }
+.post-date { margin: 12px 0 0; font-size: 15px; color: #4A5A5C; }
+
+.entry-content { font-size: 17px; color: #3A4A4C; overflow-wrap: break-word; }
+.entry-content > * { max-width: 760px; }
+.entry-content > .alignwide, .entry-content > .alignfull { max-width: none; }
+.entry-content h2 { margin: 48px 0 12px; font-size: 30px; }
+.entry-content h3 { margin: 32px 0 8px; font-size: 21px; color: #0F5257; }
+.entry-content > :first-child { margin-top: 0; }
+.entry-content img { max-width: 100%; height: auto; }
+.entry-content table { border-collapse: collapse; width: 100%; }
+.entry-content th, .entry-content td { padding: 10px 14px; border: 1px solid #DCE5E4; text-align: left; }
+
+/* Post lists */
+.post-item { max-width: 760px; padding: 28px 0; border-bottom: 1px solid #DCE5E4; }
+.post-item:first-child { padding-top: 0; }
+.post-item h2 { margin: 0; font-size: 26px; }
+.post-item h2 a { text-decoration: none; }
+.post-item h2 a:hover { text-decoration: underline; }
+.post-item .post-date { margin-top: 4px; }
+.post-item p:last-child { margin-bottom: 0; }
+.nav-links { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 24px; max-width: 760px; margin-top: 40px; }
+.pagination .nav-links { justify-content: flex-start; }
+
+/* Forms and comments */
+.search-form { max-width: 520px; margin: 24px 0; }
+.search-form label { display: block; margin-bottom: 6px; font-weight: 600; }
+.search-row { display: flex; gap: 8px; }
+.search-row input { flex: 1; min-width: 0; }
+.search-row input,
+.comment-form input:not([type="submit"], [type="checkbox"]),
+.comment-form textarea {
+  box-sizing: border-box;
+  padding: 11px 14px;
+  border: 1px solid #6B7F81;
+  border-radius: 6px;
+  background: #FFFFFF;
+  color: inherit;
+  font: inherit;
+}
+button.btn { border: 0; font: inherit; font-weight: 600; cursor: pointer; }
+.comments { max-width: 760px; margin-top: 56px; }
+/* WordPress gives avatars the class "photo", which style.css makes full width. */
+.comments .avatar.photo { display: inline-block; width: 32px; height: 32px; margin-right: 8px; border-radius: 50%; vertical-align: middle; }
+.comment-form label { display: block; }
+.comment-form .comment-form-cookies-consent label { display: inline; }
+.comment-form input:not([type="submit"], [type="checkbox"]), .comment-form textarea { width: 100%; }
+.comment-form [type="submit"] {
+  min-height: 44px;
+  padding: 12px 24px;
+  border: 0;
+  border-radius: 6px;
+  background: #0F5257;
+  color: #FFFFFF;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Small screens */
+@media (max-width: 800px) {
+  .has-menu-toggle .menu-toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    min-height: 44px;
+    padding: 10px 18px;
+    border: 1px solid #0F5257;
+    border-radius: 6px;
+    background: #FFFFFF;
+    color: #0F5257;
+    font: inherit;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .menu-toggle-icon { width: 18px; height: 12px; box-sizing: border-box; border: solid currentColor; border-width: 2px 0; }
+  .menu-toggle[aria-expanded="true"] .menu-toggle-icon { height: 2px; border-bottom: 0; }
+
+  .header-row { padding-bottom: 16px; }
+  .brand { flex: 1 1 100%; }
+  .brand .logo { width: 56px; flex: none; }
+  .brand-name { font-size: 19px; }
+
+  .has-menu-toggle .main-nav { display: none; }
+  .has-menu-toggle .main-nav.is-open { display: block; padding-bottom: 12px; }
+  .nav-list { display: block; }
+  .nav-list > li { display: block; border-top: 1px solid #DCE5E4; }
+  .nav-list .navlink { display: block; padding: 12px 4px; font-size: 16px; }
+  .nav-list > .menu-item-has-children > .navlink::after { display: none; }
+  .nav-list .sub-menu { position: static; padding: 0 0 8px 16px; border: 0; visibility: visible; opacity: 1; }
+  .nav-list .sub-menu .navlink { padding: 10px 4px; }
+  .nav-list .current-menu-item > .navlink,
+  .nav-list .current-menu-ancestor > .navlink,
+  .nav-list .sub-menu .current-menu-item > .navlink { box-shadow: none; font-weight: 700; }
+
+  .page-header .wrap { padding-top: 36px; padding-bottom: 32px; }
+  .page-header h1 { font-size: 32px; }
+}
